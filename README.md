@@ -1,0 +1,2 @@
+# modularmodule-go
+Python script
